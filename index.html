@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Form Validation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="form-card">
+
+            <div class="form-header">
+                <h1>Registration Form</h1>
+                <p>Please fill in the form carefully.</p>
+            </div>
+
+            <form id="registrationForm" novalidate>
+
+                <!-- Name -->
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                    <small class="error" id="nameError"></small>
+                </div>
+
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+
+                    <small class="error" id="emailError"></small>
+                </div>
+
+
+                <!-- Phone -->
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+
+                    <input type="tel" id="phone" name="phone" placeholder="03001234567" required>
+
+                    <small class="error" id="phoneError"></small>
+                </div>
+
+
+                <!-- Password -->
+                <div class="form-group">
+                    <label for="password">Password</label>
+
+                    <input type="password" id="password" name="password" placeholder="Enter password" minlength="6"
+                        required>
+
+                    <small class="error" id="passwordError"></small>
+                </div>
+
+
+                <!-- Confirm Password -->
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+
+                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter password"
+                        required>
+
+                    <small class="error" id="confirmPasswordError"></small>
+                </div>
+
+
+                <button type="submit">Create Account</button>
+
+                <p id="successMessage" class="success"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
